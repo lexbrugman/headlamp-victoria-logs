@@ -1,0 +1,11 @@
+version: 2026.1206.1
+name: headlamp_victoria_logs
+displayName: VictoriaLogs
+createdAt: "2026-12-06T04:32:25Z"
+description: Persistent workload logs in Headlamp, served from VictoriaLogs
+homeURL: https://github.com/lexbrugman/headlamp-victoria-logs
+annotations:
+  headlamp/plugin/archive-url: https://github.com/lexbrugman/headlamp-victoria-logs/releases/download/2026.1206.1/headlamp-victoria-logs-2026.1206.1.tar.gz
+  headlamp/plugin/archive-checksum: 093b33413b7758725369fd3e8914692a1d763432399c23a7f984588d507ed2be
+  headlamp/plugin/version-compat: ">=0.22"
+  headlamp/plugin/distro-compat: in-cluster,web,docker-desktop,desktop
